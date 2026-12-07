@@ -1,0 +1,364 @@
+
+==================== Problem 01 ====================
+    name  age  score
+0  Amina   21     85
+1  Rahim   22     78
+    name  age  score
+0  Amina   21     85
+1  Rahim   22     78
+
+==================== Problem 02 ====================
+Data: [10, 12, 12, 14, 16, 18, 20]
+Mean: 14.571428571428571
+Median: 14
+All modes: [12]
+Population variance: 11.10204081632653
+Population standard deviation: 3.331972511340172
+Sample variance: 12.952380952380953
+Sample standard deviation: 3.5989416433697494
+
+==================== Problem 03 ====================
+statistics mean / sample stdev: 3.0 1.5811388300841898
+math sqrt / factorial / log: 5.0 120 1.0
+NumPy vectorized square: [ 1.  4.  9. 16. 25.]
+NumPy mean / population variance: 3.0 2.0
+NumPy dot product: 55.0
+SciPy descriptive statistics: DescribeResult(nobs=np.int64(5), minmax=(np.float64(1.0), np.float64(5.0)), mean=np.float64(3.0), variance=np.float64(2.5), skewness=np.float64(0.0), kurtosis=np.float64(-1.3))
+SciPy z-scores: [-1.41421356 -0.70710678  0.          0.70710678  1.41421356]
+Standard normal P(Z <= 1.96): 0.9750021048517795
+
+==================== Problem 04 ====================
+        count       mean       std
+passed                            
+0         187  47.578661  9.488467
+1         173  71.761006  8.907828
+
+==================== Problem 05 ====================
+Shape: (360, 7)
+First five rows:
+    study_hours  attendance  previous_score  ... internet  exam_score  passed
+0     7.739560   95.874174       58.454905  ...       no   67.712474       1
+1     4.388784   47.184015       52.472937  ...       no   45.673678       0
+2     8.585979   47.026214       22.688206  ...       no   60.395315       1
+3     6.973680   45.262541       91.983089  ...      yes   62.487654       1
+4     0.941773   79.471797       27.725201  ...       no   42.807684       0
+
+[5 rows x 7 columns]
+Last five rows:
+      study_hours  attendance  previous_score  ... internet  exam_score  passed
+355     5.226318   51.110761       44.166176  ...       no   62.370354       1
+356     7.639234   73.730244       60.841130  ...       no   67.613541       1
+357     7.992447   46.113649       56.736819  ...      yes   61.993385       1
+358     4.921532   79.175328       67.415188  ...       no   60.209096       1
+359     5.995934   97.320966       45.058345  ...       no   60.485433       1
+
+[5 rows x 7 columns]
+<class 'pandas.DataFrame'>
+RangeIndex: 360 entries, 0 to 359
+Data columns (total 7 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   study_hours     360 non-null    float64
+ 1   attendance      360 non-null    float64
+ 2   previous_score  360 non-null    float64
+ 3   sleep_hours     360 non-null    float64
+ 4   internet        360 non-null    str    
+ 5   exam_score      360 non-null    float64
+ 6   passed          360 non-null    int64  
+dtypes: float64(5), int64(1), str(1)
+memory usage: 19.8 KB
+Descriptive statistics:
+         study_hours  attendance  ...  exam_score      passed
+count    360.000000  360.000000  ...  360.000000  360.000000
+unique          NaN         NaN  ...         NaN         NaN
+top             NaN         NaN  ...         NaN         NaN
+freq            NaN         NaN  ...         NaN         NaN
+mean       4.939813   70.909683  ...   59.199621    0.480556
+std        2.848042   17.545834  ...   15.200150    0.500317
+min        0.073623   40.270007  ...   12.524190    0.000000
+25%        2.359816   56.683731  ...   48.486882    0.000000
+50%        4.930720   71.638911  ...   59.311796    0.000000
+75%        7.509779   86.350688  ...   69.765709    1.000000
+max        9.923756   99.946284  ...   96.180449    1.000000
+
+[11 rows x 7 columns]
+Missing values:
+ study_hours       0
+attendance        0
+previous_score    0
+sleep_hours       0
+internet          0
+exam_score        0
+passed            0
+dtype: int64
+Duplicates: 0
+Class counts:
+ passed
+0    187
+1    173
+Name: count, dtype: int64
+Attendance >= 90:
+     study_hours  attendance  previous_score  ... internet  exam_score  passed
+0      7.739560   95.874174       58.454905  ...       no   67.712474       1
+9      4.503859   93.901993       58.706585  ...      yes   51.652801       0
+16     5.545848   96.167648       35.526541  ...       no   74.035797       1
+21     3.545260   96.168399       28.405278  ...       no   42.292272       0
+25     1.946387   99.197893       56.712650  ...      yes   54.234161       0
+
+[5 rows x 7 columns]
+
+==================== Problem 06 ====================
+Before: (362, 7) 
+Missing:
+ study_hours       18
+attendance        18
+previous_score     0
+sleep_hours        0
+internet          18
+exam_score         0
+passed             0
+dtype: int64
+After duplicate removal: (360, 7)
+Missing after training-fitted imputation: 0 0
+
+==================== Problem 07 ====================
+Train/test feature shapes: (48, 409) (12, 409)
+First vocabulary terms: ['act' 'act now' 'after' 'after dinner' 'after the' 'am' 'am running' 'an'
+ 'an umbrella' 'and' 'and save' 'are' 'are due' 'are going' 'are the'
+ 'are you' 'arrives' 'arrives at' 'assignment' 'at']
+Confusion matrix (rows=actual, columns=predicted):
+[[5 1]
+ [0 6]]
+              precision    recall  f1-score   support
+
+         ham       1.00      0.83      0.91         6
+        spam       0.86      1.00      0.92         6
+
+    accuracy                           0.92        12
+   macro avg       0.93      0.92      0.92        12
+weighted avg       0.93      0.92      0.92        12
+
+
+==================== Problem 08 ====================
+Training Pearson correlations:
+ sleep_hours      -0.125411
+attendance        0.200570
+previous_score    0.390173
+study_hours       0.629348
+dtype: float64
+Selected (|r| >= 0.2): ['study_hours', 'attendance', 'previous_score']
+MAE: 7.42
+RMSE: 9.31
+R²: 0.640
+
+==================== Problem 09 ====================
+Selected terms:
+ the          8.894737
+claim        6.000000
+cash         6.000000
+now          6.000000
+free         6.000000
+click        5.000000
+offer        5.000000
+at           4.000000
+exclusive    4.000000
+lottery      4.000000
+is           3.000000
+please       3.000000
+prize        3.000000
+we           3.000000
+won          2.000000
+dtype: float64
+Confusion matrix (rows=actual, columns=predicted):
+[[6 0]
+ [1 5]]
+              precision    recall  f1-score   support
+
+         ham       0.86      1.00      0.92         6
+        spam       1.00      0.83      0.91         6
+
+    accuracy                           0.92        12
+   macro avg       0.93      0.92      0.92        12
+weighted avg       0.93      0.92      0.92        12
+
+
+==================== Problem 10 ====================
+Training mutual information:
+ study_hours       0.158437
+attendance        0.000000
+previous_score    0.047380
+sleep_hours       0.015102
+dtype: float64
+Selected: ['study_hours', 'previous_score', 'sleep_hours']
+Confusion matrix (rows=actual, columns=predicted):
+[[25 12]
+ [ 6 29]]
+              precision    recall  f1-score   support
+
+           0       0.81      0.68      0.74        37
+           1       0.71      0.83      0.76        35
+
+    accuracy                           0.75        72
+   macro avg       0.76      0.75      0.75        72
+weighted avg       0.76      0.75      0.75        72
+
+
+==================== Problem 11 ====================
+Training minimums:
+ study_hours       0.0
+attendance        0.0
+previous_score    0.0
+dtype: float64
+Training maximums:
+ study_hours       1.0
+attendance        1.0
+previous_score    1.0
+dtype: float64
+Test examples:
+      study_hours  attendance  previous_score
+107     0.268909    0.941172        0.231937
+313     0.365629    0.700159        0.913295
+274     0.683597    0.044438        0.930129
+279     0.856607    0.865627        0.281961
+348     0.591579    0.436240        0.022175
+Unseen values can lie outside [0, 1] when outside the training range.
+
+==================== Problem 12 ====================
+Train/test: (288, 5) (72, 5)
+Train class proportions:
+ passed
+0    0.520833
+1    0.479167
+Name: proportion, dtype: float64
+Test class proportions:
+ passed
+0    0.513889
+1    0.486111
+Name: proportion, dtype: float64
+Confusion matrix (rows=actual, columns=predicted):
+[[27 10]
+ [ 7 28]]
+              precision    recall  f1-score   support
+
+           0       0.79      0.73      0.76        37
+           1       0.74      0.80      0.77        35
+
+    accuracy                           0.76        72
+   macro avg       0.77      0.76      0.76        72
+weighted avg       0.77      0.76      0.76        72
+
+
+==================== Problem 13 ====================
+ test_fraction  train_fraction  mean_accuracy  std_accuracy
+           0.1             0.9       0.776389      0.056624
+           0.2             0.8       0.774306      0.034281
+           0.3             0.7       0.783796      0.030381
+           0.4             0.6       0.782639      0.021148
+Repeated splits overlap; standard deviations are descriptive, not confidence intervals.
+Use a separate final holdout if choosing a split ratio from these results.
+
+==================== Problem 14 ====================
+Salary = 25341.58 + 5024.19 × years
+MAE: 3337.63
+RMSE: 4270.93
+R²: 0.976
+Prediction for 5 years: 50462.529996368445
+
+==================== Problem 15 ====================
+Intercept: 47587.4289347399
+Coefficients:
+ area_sqft      171.717860
+bedrooms     18067.829151
+age_years    -1205.499754
+dtype: float64
+MAE: 17509.54
+RMSE: 22572.50
+R²: 0.979
+Example house price (arbitrary currency units): 398828.0669971947
+
+==================== Problem 16 ====================
+Intercept: 20.05060300050691
+Coefficients:
+ study_hours       3.382371
+attendance        0.173485
+previous_score    0.297074
+sleep_hours      -0.943901
+dtype: float64
+MAE: 7.16
+RMSE: 9.17
+R²: 0.651
+Example exam score: 69.27894000262371
+Linear regression can predict outside 0–100; evaluate before applying score bounds.
+
+==================== Problem 17 ====================
+Confusion matrix (rows=actual, columns=predicted):
+[[27 10]
+ [ 7 28]]
+              precision    recall  f1-score   support
+
+           0       0.79      0.73      0.76        37
+           1       0.74      0.80      0.77        35
+
+    accuracy                           0.76        72
+   macro avg       0.77      0.76      0.76        72
+weighted avg       0.77      0.76      0.76        72
+
+Example P(pass): 0.18637673811990435
+
+==================== Problem 18 ====================
+SIMULATED educational data; results do not establish clinical validity.
+Confusion matrix (rows=actual, columns=predicted):
+[[49  9]
+ [19 23]]
+              precision    recall  f1-score   support
+
+           0       0.72      0.84      0.78        58
+           1       0.72      0.55      0.62        42
+
+    accuracy                           0.72       100
+   macro avg       0.72      0.70      0.70       100
+weighted avg       0.72      0.72      0.71       100
+
+ROC AUC: 0.7495894909688012
+
+==================== Problem 19 ====================
+Confusion matrix (rows=actual, columns=predicted):
+[[5 1]
+ [0 6]]
+              precision    recall  f1-score   support
+
+         ham       1.00      0.83      0.91         6
+        spam       0.86      1.00      0.92         6
+
+    accuracy                           0.92        12
+   macro avg       0.93      0.92      0.92        12
+weighted avg       0.93      0.92      0.92        12
+
+                               message prediction
+0       Claim your free cash prize now       spam
+1  Please send the class notes tonight        ham
+This small toy corpus demonstrates text classification, not deployment accuracy.
+
+==================== Problem 20 ====================
+Five-fold comparison on training data only:
+               model  cv_mean_accuracy  cv_std_accuracy
+                SVM          0.791531         0.053217
+Logistic Regression          0.791470         0.056104
+      Random Forest          0.788203         0.077977
+      Decision Tree          0.750091         0.049733
+                KNN          0.746279         0.071058
+
+Selected model: SVM 
+Final untouched holdout evaluation:
+Confusion matrix (rows=actual, columns=predicted):
+[[27 10]
+ [ 9 26]]
+              precision    recall  f1-score   support
+
+           0       0.75      0.73      0.74        37
+           1       0.72      0.74      0.73        35
+
+    accuracy                           0.74        72
+   macro avg       0.74      0.74      0.74        72
+weighted avg       0.74      0.74      0.74        72
+
