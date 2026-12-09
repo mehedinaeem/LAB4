@@ -1,0 +1,8 @@
+# Install: python3 -m pip install -r group-1/requirements.txt
+# Only problem 2 needs external libraries.
+gTTS
+openai-whisper
+# Optional Google recognition engine:
+SpeechRecognition
+# Also install system FFmpeg: sudo apt-get install ffmpeg
+# Whisper downloads model weights on the first run; no NLTK downloads needed.

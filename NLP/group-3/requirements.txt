@@ -1,0 +1,5 @@
+# Only problem 2 needs an external Python library.
+# Install: python3 -m pip install -r group-3/requirements.txt
+nltk
+# Download the tokenizer and English POS tagger data separately:
+# python3 -m nltk.downloader -d ./group-3/nltk_data punkt_tab averaged_perceptron_tagger_eng
